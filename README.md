@@ -24,3 +24,7 @@ Forge is a frontend prototype. Repository data is local demo data; Git operation
 - styles.css — design system and responsive styles
 - src/data.js — sample repositories and data
 - src/app.js — rendering and interactive behavior
+
+
+## Icons
+Forge uses Lucide icons from the Lucide browser bundle. The interface includes readable text glyph fallbacks if the external icon script cannot load. An internet connection is required for the CDN version.
